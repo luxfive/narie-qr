@@ -1,0 +1,7 @@
+{
+  "name": "Narie - Scented Candle Messages",
+  "description": "A premium experience for Narie candle customers to create and view personalized digital greetings and videos via QR codes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
